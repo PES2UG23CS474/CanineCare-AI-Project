@@ -1,0 +1,28 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secret files
+.env
+**/.env
+password.txt
+
+# Database
+db.sqlite3
+**/db.sqlite3
+
+# IDE settings
+.idea/
+.vscode/
+
+# Uploaded user files
+webapp/media/
+
+# Temporary files
+.pytest_cache/
